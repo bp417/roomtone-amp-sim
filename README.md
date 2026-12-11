@@ -1,6 +1,6 @@
 # Roomtone Amp Sim
 
-A free amp simulator / distortion effect plugin (VST3) for Windows, by **Northern Valley Audio**.
+A free amp simulator / distortion effect plugin (VST3) for Windows, by **BP Hosted Audio**.
 
 **[⬇ Download v1.2.25 for Windows (64-bit)](https://github.com/bp417/roomtone-amp-sim/releases/latest/download/Roomtone-Amp-Sim-v1.2.25-VST3-Win-x64.zip)** (27 MB)
 
@@ -25,7 +25,7 @@ Not available for macOS or Linux.
    ```
    Copy the entire folder, not just the file inside it. Windows will ask for administrator permission. Click **Continue**.
 3. Open your DAW and rescan plugins.
-4. Look for **Roomtone Amp Sim** under effects (category: Fx / Distortion, vendor: Northern Valley Audio).
+4. Look for **Roomtone Amp Sim** under effects (category: Fx / Distortion).
 
 > Don't rename the folder or the file inside it. The names must match, or some DAWs won't load the plugin.
 
@@ -48,7 +48,7 @@ The plugin isn't code-signed, which is normal for free plugins from independent 
 SHA-256 of `Roomtone-Amp-Sim-v1.2.25-VST3-Win-x64.zip`:
 
 ```
-c9e2a483096f9446da3043eab8134336f9eeab5a17c5e235bc6bccafebb2709a
+e6a7cd851c3f8c5e73beb0331938e9278caee86df812903f8165c2020ac61009
 ```
 
 SHA-256 of the plugin file (`Roomtone Amp Sim.vst3\Contents\x86_64-win\Roomtone Amp Sim.vst3`):
